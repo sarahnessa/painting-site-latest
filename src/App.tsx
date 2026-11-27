@@ -7,7 +7,8 @@ import SeriesPage from "./pages/SeriesPage";
 import Contact from "./pages/Contact";
 import BlobShape from "./components/BlobShape";
 
-type Page = "home" | "nature-spirit" | "science-art" | "travel-gems" | "contact";
+type Page =
+  "home" | "nature-spirit" | "science-art" | "travel-gems" | "contact";
 
 interface BidEntry {
   paintingId: string;
@@ -27,7 +28,12 @@ export default function App() {
     window.scrollTo({ top: 0, behavior: "smooth" });
   }, [page]);
 
-  const handleBidPlaced = (paintingId: string, title: string, bidAmount: number, series: string) => {
+  const handleBidPlaced = (
+    paintingId: string,
+    title: string,
+    bidAmount: number,
+    series: string,
+  ) => {
     setBids((prev) => {
       const existing = prev.findIndex((b) => b.paintingId === paintingId);
       if (existing >= 0) {
@@ -45,7 +51,9 @@ export default function App() {
   };
 
   const activeBids: Record<string, number> = {};
-  bids.forEach((b) => { activeBids[b.paintingId] = b.bidAmount; });
+  bids.forEach((b) => {
+    activeBids[b.paintingId] = b.bidAmount;
+  });
 
   return (
     <div style={{ backgroundColor: "#FAFAFA", minHeight: "100vh" }}>
@@ -72,7 +80,9 @@ export default function App() {
       {/* Pages */}
       <main>
         {page === "home" && <Home onNav={(p) => setPage(p as Page)} />}
-        {(page === "nature-spirit" || page === "science-art" || page === "travel-gems") && (
+        {(page === "nature-spirit" ||
+          page === "science-art" ||
+          page === "travel-gems") && (
           <SeriesPage
             seriesId={page}
             onBidPlaced={handleBidPlaced}
@@ -102,13 +112,16 @@ export default function App() {
               <span style={{ color: "#FFD15C" }}>S.</span> Nessa
             </p>
             <p className="text-sm leading-relaxed" style={{ color: "#9CA3AF" }}>
-              Oil painter, studio artist.
-              Paintings will be available by open auction.
+              Oil painter, studio artist. Paintings will be available by open
+              auction.
             </p>
           </div>
 
           <div>
-            <p className="text-xs font-medium tracking-[0.2em] uppercase mb-4" style={{ color: "#FFD15C" }}>
+            <p
+              className="text-xs font-medium tracking-[0.2em] uppercase mb-4"
+              style={{ color: "#FFD15C" }}
+            >
               Series
             </p>
             <div className="space-y-2">
@@ -131,12 +144,21 @@ export default function App() {
           </div>
 
           <div>
-            <p className="text-xs font-medium tracking-[0.2em] uppercase mb-4" style={{ color: "#FFD15C" }}>
+            <p
+              className="text-xs font-medium tracking-[0.2em] uppercase mb-4"
+              style={{ color: "#FFD15C" }}
+            >
               Studio
             </p>
             <div className="space-y-2">
-              {["San Francisco, CA", "sarahnessaart@gmail.com", "Ships worldwide"].map((item) => (
-                <p key={item} className="text-sm" style={{ color: "#9CA3AF" }}>{item}</p>
+              {[
+                "San Francisco, CA",
+                "sarahnessaart@gmail.com",
+                "Ships worldwide",
+              ].map((item) => (
+                <p key={item} className="text-sm" style={{ color: "#9CA3AF" }}>
+                  {item}
+                </p>
               ))}
               <button
                 onClick={() => setPage("contact")}

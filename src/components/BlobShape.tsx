@@ -34,9 +34,17 @@ const morphPairs: Record<string, [string, string]> = {
   ],
 };
 
-export default function BlobShape({ color, opacity = 0.18, size = 320, className = "", variant = "a" }: BlobShapeProps) {
+export default function BlobShape({
+  color,
+  opacity = 0.18,
+  size = 320,
+  className = "",
+  variant = "a",
+}: BlobShapeProps) {
   const [p1, p2] = morphPairs[variant] ?? morphPairs.a;
-  const dur = { a: "8s", b: "11s", c: "14s", d: "9s", e: "12s", f: "10s" }[variant] ?? "10s";
+  const dur =
+    { a: "8s", b: "11s", c: "14s", d: "9s", e: "12s", f: "10s" }[variant] ??
+    "10s";
 
   return (
     <svg

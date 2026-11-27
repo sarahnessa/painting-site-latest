@@ -39,11 +39,18 @@ export default function CartPanel({ bids, onClose, onRemove }: CartPanelProps) {
         style={{ borderLeft: "1px solid #EDE8D8" }}
       >
         {/* Header */}
-        <div className="flex items-center justify-between p-6" style={{ borderBottom: "1px solid #EDE8D8" }}>
+        <div
+          className="flex items-center justify-between p-6"
+          style={{ borderBottom: "1px solid #EDE8D8" }}
+        >
           <div>
-            <h2 className="font-display text-2xl" style={{ color: "#1C1B2E" }}>Your Bids</h2>
+            <h2 className="font-display text-2xl" style={{ color: "#1C1B2E" }}>
+              Your Bids
+            </h2>
             <p className="text-sm mt-0.5" style={{ color: "#E68A00" }}>
-              {bids.length === 0 ? "No active bids" : `${bids.length} active bid${bids.length > 1 ? "s" : ""}`}
+              {bids.length === 0
+                ? "No active bids"
+                : `${bids.length} active bid${bids.length > 1 ? "s" : ""}`}
             </p>
           </div>
           <button
@@ -69,11 +76,17 @@ export default function CartPanel({ bids, onClose, onRemove }: CartPanelProps) {
               <div
                 key={bid.paintingId}
                 className="rounded-2xl p-5"
-                style={{ backgroundColor: "#FAFAF5", border: "1px solid #EDE8D8" }}
+                style={{
+                  backgroundColor: "#FAFAF5",
+                  border: "1px solid #EDE8D8",
+                }}
               >
                 <div className="flex items-start justify-between gap-3">
                   <div className="flex-1 min-w-0">
-                    <p className="font-medium text-base truncate" style={{ color: "#1C1B2E" }}>
+                    <p
+                      className="font-medium text-base truncate"
+                      style={{ color: "#1C1B2E" }}
+                    >
                       {bid.title}
                     </p>
                     <p
@@ -92,8 +105,13 @@ export default function CartPanel({ bids, onClose, onRemove }: CartPanelProps) {
                   </button>
                 </div>
                 <div className="mt-3 flex items-center justify-between">
-                  <span className="text-sm" style={{ color: "#9CA3AF" }}>Your bid</span>
-                  <span className="font-display text-xl" style={{ color: "#1C1B2E" }}>
+                  <span className="text-sm" style={{ color: "#9CA3AF" }}>
+                    Your bid
+                  </span>
+                  <span
+                    className="font-display text-xl"
+                    style={{ color: "#1C1B2E" }}
+                  >
                     ${bid.bidAmount.toLocaleString()}
                   </span>
                 </div>
@@ -106,17 +124,32 @@ export default function CartPanel({ bids, onClose, onRemove }: CartPanelProps) {
         {bids.length > 0 && (
           <div className="p-6" style={{ borderTop: "1px solid #EDE8D8" }}>
             <div className="flex justify-between items-center mb-4">
-              <span className="text-base font-medium" style={{ color: "#6B6880" }}>Total committed</span>
-              <span className="font-display text-2xl" style={{ color: "#1C1B2E" }}>
+              <span
+                className="text-base font-medium"
+                style={{ color: "#6B6880" }}
+              >
+                Total committed
+              </span>
+              <span
+                className="font-display text-2xl"
+                style={{ color: "#1C1B2E" }}
+              >
                 ${total.toLocaleString()}
               </span>
             </div>
-            <p className="text-sm mb-4 leading-relaxed" style={{ color: "#9CA3AF" }}>
-              Winning bidders are contacted by email within 24 hours of auction close to arrange payment and shipping.
+            <p
+              className="text-sm mb-4 leading-relaxed"
+              style={{ color: "#9CA3AF" }}
+            >
+              Winning bidders are contacted by email within 24 hours of auction
+              close to arrange payment and shipping.
             </p>
             <button
               className="w-full py-3.5 rounded-full text-base font-medium transition-all hover:opacity-90"
-              style={{ background: "linear-gradient(135deg, #FFD15C, #FFBD2E)", color: "#1C1B2E" }}
+              style={{
+                background: "linear-gradient(135deg, #FFD15C, #FFBD2E)",
+                color: "#1C1B2E",
+              }}
             >
               Contact Artist to Confirm →
             </button>

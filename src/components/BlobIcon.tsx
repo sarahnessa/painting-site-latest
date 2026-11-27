@@ -34,7 +34,15 @@ const icons: Record<BlobIconType, (fg: string) => React.ReactNode> = {
       <circle cx="4" cy="-16" r="10" fill={fg} opacity="0.6" />
       <circle cx="30" cy="16" r="12" fill={fg} opacity="0.75" />
       {/* Brush dab mark */}
-      <ellipse cx="-4" cy="32" rx="18" ry="7" fill={fg} opacity="0.35" transform="rotate(-15,-4,32)" />
+      <ellipse
+        cx="-4"
+        cy="32"
+        rx="18"
+        ry="7"
+        fill={fg}
+        opacity="0.35"
+        transform="rotate(-15,-4,32)"
+      />
     </>
   ),
 
@@ -53,7 +61,15 @@ const icons: Record<BlobIconType, (fg: string) => React.ReactNode> = {
         opacity="0.85"
       />
       {/* Handle nub */}
-      <ellipse cx="-62" cy="14" rx="8" ry="5" fill={fg} opacity="0.5" transform="rotate(-20,-62,14)" />
+      <ellipse
+        cx="-62"
+        cy="14"
+        rx="8"
+        ry="5"
+        fill={fg}
+        opacity="0.5"
+        transform="rotate(-20,-62,14)"
+      />
     </>
   ),
 
@@ -66,10 +82,36 @@ const icons: Record<BlobIconType, (fg: string) => React.ReactNode> = {
         opacity="0.14"
       />
       {/* Clock face arc */}
-      <circle cx="4" cy="4" r="38" fill="none" stroke={fg} strokeWidth="7" opacity="0.9" />
+      <circle
+        cx="4"
+        cy="4"
+        r="38"
+        fill="none"
+        stroke={fg}
+        strokeWidth="7"
+        opacity="0.9"
+      />
       {/* Hands */}
-      <line x1="4" y1="4" x2="4" y2="-24" stroke={fg} strokeWidth="7" strokeLinecap="round" opacity="0.9" />
-      <line x1="4" y1="4" x2="22" y2="14" stroke={fg} strokeWidth="5" strokeLinecap="round" opacity="0.7" />
+      <line
+        x1="4"
+        y1="4"
+        x2="4"
+        y2="-24"
+        stroke={fg}
+        strokeWidth="7"
+        strokeLinecap="round"
+        opacity="0.9"
+      />
+      <line
+        x1="4"
+        y1="4"
+        x2="22"
+        y2="14"
+        stroke={fg}
+        strokeWidth="5"
+        strokeLinecap="round"
+        opacity="0.7"
+      />
     </>
   ),
 
@@ -82,21 +124,9 @@ const icons: Record<BlobIconType, (fg: string) => React.ReactNode> = {
         opacity="0.14"
       />
       {/* Stylized plane */}
-      <path
-        d="M-60,4 L20,-20 L60,-2 L20,6 Z"
-        fill={fg}
-        opacity="0.9"
-      />
-      <path
-        d="M-20,-14 L0,-36 L16,-24 Z"
-        fill={fg}
-        opacity="0.7"
-      />
-      <path
-        d="M10,6 L18,26 L28,14 Z"
-        fill={fg}
-        opacity="0.6"
-      />
+      <path d="M-60,4 L20,-20 L60,-2 L20,6 Z" fill={fg} opacity="0.9" />
+      <path d="M-20,-14 L0,-36 L16,-24 Z" fill={fg} opacity="0.7" />
+      <path d="M10,6 L18,26 L28,14 Z" fill={fg} opacity="0.6" />
       {/* Trail dots */}
       <circle cx="-68" cy="10" r="4" fill={fg} opacity="0.35" />
       <circle cx="-76" cy="18" r="2.5" fill={fg} opacity="0.25" />
@@ -112,9 +142,27 @@ const icons: Record<BlobIconType, (fg: string) => React.ReactNode> = {
         opacity="0.14"
       />
       {/* Frame rectangle */}
-      <rect x="-42" y="-34" width="84" height="64" rx="4" fill="none" stroke={fg} strokeWidth="7" opacity="0.9" />
+      <rect
+        x="-42"
+        y="-34"
+        width="84"
+        height="64"
+        rx="4"
+        fill="none"
+        stroke={fg}
+        strokeWidth="7"
+        opacity="0.9"
+      />
       {/* Inner canvas line */}
-      <rect x="-28" y="-20" width="56" height="36" rx="2" fill={fg} opacity="0.2" />
+      <rect
+        x="-28"
+        y="-20"
+        width="56"
+        height="36"
+        rx="2"
+        fill={fg}
+        opacity="0.2"
+      />
       {/* Corner brackets */}
       <circle cx="-42" cy="-34" r="5" fill={fg} opacity="0.7" />
       <circle cx="42" cy="-34" r="5" fill={fg} opacity="0.7" />
@@ -147,8 +195,23 @@ const icons: Record<BlobIconType, (fg: string) => React.ReactNode> = {
         opacity="0.14"
       />
       {/* Envelope */}
-      <rect x="-52" y="-28" width="104" height="64" rx="8" fill={fg} opacity="0.85" />
-      <path d="M-52,-28 L4,12 L60,-28" fill="none" stroke="white" strokeWidth="6" strokeLinecap="round" opacity="0.9" />
+      <rect
+        x="-52"
+        y="-28"
+        width="104"
+        height="64"
+        rx="8"
+        fill={fg}
+        opacity="0.85"
+      />
+      <path
+        d="M-52,-28 L4,12 L60,-28"
+        fill="none"
+        stroke="white"
+        strokeWidth="6"
+        strokeLinecap="round"
+        opacity="0.9"
+      />
     </>
   ),
 
@@ -161,9 +224,35 @@ const icons: Record<BlobIconType, (fg: string) => React.ReactNode> = {
         opacity="0.14"
       />
       <circle cx="4" cy="4" r="42" fill={fg} opacity="0.15" />
-      <circle cx="4" cy="4" r="42" fill="none" stroke={fg} strokeWidth="6" opacity="0.85" />
-      <line x1="4" y1="4" x2="4" y2="-26" stroke={fg} strokeWidth="6" strokeLinecap="round" opacity="0.9" />
-      <line x1="4" y1="4" x2="26" y2="18" stroke={fg} strokeWidth="5" strokeLinecap="round" opacity="0.75" />
+      <circle
+        cx="4"
+        cy="4"
+        r="42"
+        fill="none"
+        stroke={fg}
+        strokeWidth="6"
+        opacity="0.85"
+      />
+      <line
+        x1="4"
+        y1="4"
+        x2="4"
+        y2="-26"
+        stroke={fg}
+        strokeWidth="6"
+        strokeLinecap="round"
+        opacity="0.9"
+      />
+      <line
+        x1="4"
+        y1="4"
+        x2="26"
+        y2="18"
+        stroke={fg}
+        strokeWidth="5"
+        strokeLinecap="round"
+        opacity="0.75"
+      />
       <circle cx="4" cy="4" r="4" fill={fg} opacity="1" />
     </>
   ),
@@ -177,12 +266,36 @@ const icons: Record<BlobIconType, (fg: string) => React.ReactNode> = {
         opacity="0.14"
       />
       {/* Box */}
-      <rect x="-44" y="-12" width="88" height="58" rx="6" fill={fg} opacity="0.85" />
+      <rect
+        x="-44"
+        y="-12"
+        width="88"
+        height="58"
+        rx="6"
+        fill={fg}
+        opacity="0.85"
+      />
       {/* Lid */}
       <path d="M-50,-22 L50,-22 L44,-12 L-44,-12 Z" fill={fg} opacity="0.7" />
       {/* Ribbon */}
-      <line x1="0" y1="-22" x2="0" y2="46" stroke="white" strokeWidth="10" opacity="0.3" />
-      <rect x="-14" y="-28" width="28" height="16" rx="4" fill="white" opacity="0.5" />
+      <line
+        x1="0"
+        y1="-22"
+        x2="0"
+        y2="46"
+        stroke="white"
+        strokeWidth="10"
+        opacity="0.3"
+      />
+      <rect
+        x="-14"
+        y="-28"
+        width="28"
+        height="16"
+        rx="4"
+        fill="white"
+        opacity="0.5"
+      />
     </>
   ),
 
@@ -195,12 +308,21 @@ const icons: Record<BlobIconType, (fg: string) => React.ReactNode> = {
         opacity="0.14"
       />
       {/* Star/sparkle mark */}
-      <path d="M4,-48 L8,-8 L44,-2 L8,6 L12,46 L0,10 L-36,18 L-2,4 L-30,-28 L4,-8 Z" fill={fg} opacity="0.85" />
+      <path
+        d="M4,-48 L8,-8 L44,-2 L8,6 L12,46 L0,10 L-36,18 L-2,4 L-30,-28 L4,-8 Z"
+        fill={fg}
+        opacity="0.85"
+      />
     </>
   ),
 };
 
-export default function BlobIcon({ type, size = 80, bg = "#FFF6D0", fg = "#FFD15C" }: BlobIconProps) {
+export default function BlobIcon({
+  type,
+  size = 80,
+  bg = "#FFF6D0",
+  fg = "#FFD15C",
+}: BlobIconProps) {
   return (
     <div
       style={{

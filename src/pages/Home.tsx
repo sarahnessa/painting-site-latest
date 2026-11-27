@@ -49,7 +49,6 @@ const homepagePaintings = [
 export default function Home({
   onNav,
 }: HomeProps): import("react").JSX.Element {
-  
   //Disable links
   const [isDisabled, setIsDisabled] = useState<boolean>(false);
 

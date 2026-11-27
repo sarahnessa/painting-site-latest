@@ -9,11 +9,17 @@ export default function EntryModal({ onClose }: EntryModalProps) {
   return (
     <div
       className="fixed inset-0 z-50 flex items-center justify-center p-6"
-      style={{ backgroundColor: "rgba(28,27,46,0.6)", backdropFilter: "blur(8px)" }}
+      style={{
+        backgroundColor: "rgba(28,27,46,0.6)",
+        backdropFilter: "blur(8px)",
+      }}
     >
       <div
         className="modal-card relative bg-white rounded-3xl overflow-hidden max-w-lg w-full"
-        style={{ boxShadow: "0 40px 100px rgba(255,209,92,0.22), 0 8px 32px rgba(28,27,46,0.18)" }}
+        style={{
+          boxShadow:
+            "0 40px 100px rgba(255,209,92,0.22), 0 8px 32px rgba(28,27,46,0.18)",
+        }}
       >
         {/* Blob decorations */}
         <div className="blob-a absolute -top-20 -right-20 pointer-events-none">
@@ -22,7 +28,10 @@ export default function EntryModal({ onClose }: EntryModalProps) {
         <div className="blob-b absolute -bottom-20 -left-20 pointer-events-none">
           <BlobShape color="#FF4D6D" opacity={0.2} size={240} variant="c" />
         </div>
-        <div className="blob-c absolute top-1/2 left-1/4 pointer-events-none" style={{ transform: "translateY(-50%)" }}>
+        <div
+          className="blob-c absolute top-1/2 left-1/4 pointer-events-none"
+          style={{ transform: "translateY(-50%)" }}
+        >
           <BlobShape color="#818CF8" opacity={0.1} size={180} variant="e" />
         </div>
 
@@ -51,9 +60,13 @@ export default function EntryModal({ onClose }: EntryModalProps) {
             style={{ backgroundColor: "#FFD15C" }}
           />
 
-          <p className="text-base leading-relaxed mb-3" style={{ color: "#6B6880" }}>
-            New works are taking shape on the easel right now. The studio is actively
-            expanding — come back soon to discover fresh paintings across all three series.
+          <p
+            className="text-base leading-relaxed mb-3"
+            style={{ color: "#6B6880" }}
+          >
+            New works are taking shape on the easel right now. The studio is
+            actively expanding — come back soon to discover fresh paintings
+            across all three series.
           </p>
 
           <p className="text-base mb-8 italic" style={{ color: "#E68A00" }}>

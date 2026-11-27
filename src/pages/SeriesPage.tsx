@@ -350,146 +350,161 @@ export default function SeriesPage({
 
   return (
     <>
-    <Helmet>
-      <title>{`${config.label} | Sarah Nessa Oil Painter`}</title>
-      <meta
-        name="description"
-        content={`Sarah Nessa Oil Painter - ${config.description}`}
-      />
-      <meta property="og:title" content={`${config.label} | Sarah Nessa Oil Painter`} />
-      <meta property="og:type" content="website" />
-    </Helmet>
+      <Helmet>
+        <title>{`${config.label} | Sarah Nessa Oil Painter`}</title>
+        <meta
+          name="description"
+          content={`Sarah Nessa Oil Painter - ${config.description}`}
+        />
+        <meta
+          property="og:title"
+          content={`${config.label} | Sarah Nessa Oil Painter`}
+        />
+        <meta property="og:type" content="website" />
+      </Helmet>
 
-    <div className="min-h-screen" style={{ backgroundColor: "#FAFAFA" }}>
-      {/* Header */}
-      <section
-        className="relative overflow-hidden pt-28 pb-20"
-        style={{ backgroundColor: config.accentSoft }}
-      >
-        {/* Blobs */}
-        <div className="blob-a absolute -top-20 -right-20 pointer-events-none">
-          <BlobShape
-            color={config.accent}
-            opacity={0.2}
-            size={380}
-            variant="b"
-          />
-        </div>
-        <div className="blob-b absolute bottom-0 left-10 pointer-events-none">
-          <BlobShape
-            color={config.accent}
-            opacity={0.12}
-            size={280}
-            variant="d"
-          />
-        </div>
-
-        <div className="relative z-10 max-w-7xl mx-auto px-6">
-          <p
-            className="text-sm font-medium tracking-[0.2em] uppercase mb-3"
-            style={{ color: config.accent }}
-          >
-            Series
-          </p>
-          <h1
-            className="font-display text-5xl md:text-6xl mb-4"
-            style={{ color: "#1C1B2E" }}
-          >
-            {config.label}
-          </h1>
-          <p
-            className="text-xl mb-6 italic font-display"
-            style={{ color: config.accent }}
-          >
-            {config.tagline}
-          </p>
-          <div
-            className="w-12 h-0.5 mb-6"
-            style={{ backgroundColor: config.accent }}
-          />
-          <p
-            className="max-w-2xl text-base leading-relaxed"
-            style={{ color: "#3D3B52" }}
-          >
-            {config.description}
-          </p>
-
-          <div className="mt-8 flex items-center gap-6">
-            <div className="text-center">
-              <p className="font-display text-3xl" style={{ color: "#1C1B2E" }}>
-                {seriesPaintings.length}
-              </p>
-              <p className="text-sm" style={{ color: "#9CA3AF" }}>
-                Works
-              </p>
-            </div>
-            <div
-              className="w-px h-10"
-              style={{ backgroundColor: config.accent, opacity: 0.3 }}
-            />
-            <div className="text-center">
-              <p className="font-display text-3xl" style={{ color: "#1C1B2E" }}>
-                {seriesPaintings.reduce((s, p) => s + p.bidCount, 0)}
-              </p>
-              <p className="text-sm" style={{ color: "#9CA3AF" }}>
-                Total bids
-              </p>
-            </div>
-            <div
-              className="w-px h-10"
-              style={{ backgroundColor: config.accent, opacity: 0.3 }}
-            />
-            <div className="text-center">
-              <p className="font-display text-3xl" style={{ color: "#1C1B2E" }}>
-                Live
-              </p>
-              <p className="text-sm" style={{ color: "#9CA3AF" }}>
-                All auctions
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Paintings grid */}
-      <section className="max-w-7xl mx-auto px-6 py-16">
-        <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-2 gap-8">
-          {seriesPaintings.map((painting) => (
-            <PaintingCard
-              key={painting.id}
-              painting={painting}
-              accent={config.accent}
-              accentSoft={config.accentSoft}
-              onBidClick={() => setBidTarget(painting)}
-              userBid={activeBids[painting.id]}
-            />
-          ))}
-        </div>
-
-        <div
-          className="mt-16 rounded-3xl p-8 text-center"
+      <div className="min-h-screen" style={{ backgroundColor: "#FAFAFA" }}>
+        {/* Header */}
+        <section
+          className="relative overflow-hidden pt-28 pb-20"
           style={{ backgroundColor: config.accentSoft }}
         >
-          <p className="font-display text-xl mb-2" style={{ color: "#1C1B2E" }}>
-            New works added regularly
-          </p>
-          <p className="text-sm mb-0" style={{ color: "#6B6880" }}>
-            The studio is active. Follow along or reach out to enquire about
-            upcoming pieces.
-          </p>
-        </div>
-      </section>
+          {/* Blobs */}
+          <div className="blob-a absolute -top-20 -right-20 pointer-events-none">
+            <BlobShape
+              color={config.accent}
+              opacity={0.2}
+              size={380}
+              variant="b"
+            />
+          </div>
+          <div className="blob-b absolute bottom-0 left-10 pointer-events-none">
+            <BlobShape
+              color={config.accent}
+              opacity={0.12}
+              size={280}
+              variant="d"
+            />
+          </div>
 
-      {/* Bid modal */}
-      {bidTarget && (
-        <BidModal
-          painting={bidTarget}
-          onClose={() => setBidTarget(null)}
-          onBid={(amount) => handleBid(bidTarget, amount)}
-          currentUserBid={activeBids[bidTarget.id]}
-        />
-      )}
-    </div>
-      </>
+          <div className="relative z-10 max-w-7xl mx-auto px-6">
+            <p
+              className="text-sm font-medium tracking-[0.2em] uppercase mb-3"
+              style={{ color: config.accent }}
+            >
+              Series
+            </p>
+            <h1
+              className="font-display text-5xl md:text-6xl mb-4"
+              style={{ color: "#1C1B2E" }}
+            >
+              {config.label}
+            </h1>
+            <p
+              className="text-xl mb-6 italic font-display"
+              style={{ color: config.accent }}
+            >
+              {config.tagline}
+            </p>
+            <div
+              className="w-12 h-0.5 mb-6"
+              style={{ backgroundColor: config.accent }}
+            />
+            <p
+              className="max-w-2xl text-base leading-relaxed"
+              style={{ color: "#3D3B52" }}
+            >
+              {config.description}
+            </p>
+
+            <div className="mt-8 flex items-center gap-6">
+              <div className="text-center">
+                <p
+                  className="font-display text-3xl"
+                  style={{ color: "#1C1B2E" }}
+                >
+                  {seriesPaintings.length}
+                </p>
+                <p className="text-sm" style={{ color: "#9CA3AF" }}>
+                  Works
+                </p>
+              </div>
+              <div
+                className="w-px h-10"
+                style={{ backgroundColor: config.accent, opacity: 0.3 }}
+              />
+              <div className="text-center">
+                <p
+                  className="font-display text-3xl"
+                  style={{ color: "#1C1B2E" }}
+                >
+                  {seriesPaintings.reduce((s, p) => s + p.bidCount, 0)}
+                </p>
+                <p className="text-sm" style={{ color: "#9CA3AF" }}>
+                  Total bids
+                </p>
+              </div>
+              <div
+                className="w-px h-10"
+                style={{ backgroundColor: config.accent, opacity: 0.3 }}
+              />
+              <div className="text-center">
+                <p
+                  className="font-display text-3xl"
+                  style={{ color: "#1C1B2E" }}
+                >
+                  Live
+                </p>
+                <p className="text-sm" style={{ color: "#9CA3AF" }}>
+                  All auctions
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Paintings grid */}
+        <section className="max-w-7xl mx-auto px-6 py-16">
+          <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-2 gap-8">
+            {seriesPaintings.map((painting) => (
+              <PaintingCard
+                key={painting.id}
+                painting={painting}
+                accent={config.accent}
+                accentSoft={config.accentSoft}
+                onBidClick={() => setBidTarget(painting)}
+                userBid={activeBids[painting.id]}
+              />
+            ))}
+          </div>
+
+          <div
+            className="mt-16 rounded-3xl p-8 text-center"
+            style={{ backgroundColor: config.accentSoft }}
+          >
+            <p
+              className="font-display text-xl mb-2"
+              style={{ color: "#1C1B2E" }}
+            >
+              New works added regularly
+            </p>
+            <p className="text-sm mb-0" style={{ color: "#6B6880" }}>
+              The studio is active. Follow along or reach out to enquire about
+              upcoming pieces.
+            </p>
+          </div>
+        </section>
+
+        {/* Bid modal */}
+        {bidTarget && (
+          <BidModal
+            painting={bidTarget}
+            onClose={() => setBidTarget(null)}
+            onBid={(amount) => handleBid(bidTarget, amount)}
+            currentUserBid={activeBids[bidTarget.id]}
+          />
+        )}
+      </div>
+    </>
   );
 }

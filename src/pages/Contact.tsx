@@ -194,7 +194,9 @@ export default function Contact(): import("react").JSX.Element {
                       className="px-4 py-2.5 rounded-full text-sm font-medium"
                       style={{ backgroundColor: "#FFF6D0", color: "#E68A00" }}
                     >
-                      <a href={src} target="_blank">{platform}</a>
+                      <a href={src} target="_blank">
+                        {platform}
+                      </a>
                     </div>
                   );
                 })}

@@ -35,6 +35,7 @@ dist-ssr
 .env.test.local
 .env.production.local
 FUTURE_AUTH_PLAN.md
+.prettierrc
 
 
 # ssl/http cert
