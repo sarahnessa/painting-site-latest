@@ -41,3 +41,11 @@ FUTURE_AUTH_PLAN.md
 # ssl/http cert
 cert.pem
 key.pem
+
+# Playwright
+node_modules/
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
